@@ -3,9 +3,10 @@ variable "Name" {
 }
 
 variable "env" {
-  default = "dev"
+
 }
 
 
-
-
+variable "my_project" {
+  default = "demo-terraform"
+}
